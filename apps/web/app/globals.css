@@ -1,0 +1,57 @@
+:root {
+  --discord-dark: #36393f;
+  --discord-darker: #2f3136;
+  --discord-darkest: #202225;
+  --discord-sidebar: #2f3136;
+  --discord-text: #dcddde;
+  --discord-text-secondary: #72767d;
+  --discord-accent: #5865f2;
+  --discord-input-bg: #40444b;
+  --discord-hover: #3c3f44;
+  --discord-message-hover: #32353b;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  font-family: 'Whitney', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: var(--discord-darkest);
+  color: var(--discord-text);
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 14px;
+  height: 14px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--discord-darkest);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--discord-sidebar);
+  border: 3px solid var(--discord-darkest);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--discord-dark);
+}
